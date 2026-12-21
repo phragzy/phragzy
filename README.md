@@ -1,11 +1,6 @@
 ## Hi there 👋
 
 
-- 🔭 I’m currently working on ... Bachelors degree
-- 🌱 I’m currently learning ... Computer Science
-- 👯 I’m looking to collaborate on ... any Python, or Java project
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ... what I do in my free time
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ... I play the drums in a band named Almost Made The Mixtape
+Currently I am pursuing a bachelors degree in computer science at Southern New Hampshire University.
+In my free time, I am working on a few different projects. Currently I am deep diving into Swift to learn some Front End as well as Backend by building a workout tracker.
+I would love more projects to be a part of, so if you have any, please let me join in and help create some cool new tech. 
